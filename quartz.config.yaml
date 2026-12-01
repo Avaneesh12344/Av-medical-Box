@@ -10,7 +10,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: Avaneesh12344.github.io
+  baseUrl: baseUrl: Avaneesh12344.github.io/Av-medical-Box
   ignorePatterns:
     - private
     - templates
