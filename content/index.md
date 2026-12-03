@@ -4,37 +4,42 @@ description: "An interconnected medical library linking basic sciences with clin
 ---
 
 # Av's Medical Knowledge Base
-A connected study space for the mechanisms, microbes, medicines, and clinical patterns behind disease.
 
+<div class="home-dashboard">
 <div class="home-hero">
-  <p class="home-kicker">THE MEDICAL KNOWLEDGE ATLAS <span>·</span> BASIC SCIENCE × CLINICAL PRACTICE</p>
-  <h1>Understand the whole picture.</h1>
-  <p class="home-intro">Trace a clinical question from first principles to diagnosis and treatment. Explore a growing, interconnected library built to make those connections visible.</p>
-  <p class="home-actions"><a class="home-primary" href="/tb/00-moc/tb-moc">Explore the TB knowledge map <span>→</span></a><a class="home-secondary" href="#explore-the-disciplines">Browse subjects</a></p>
-  <div class="home-metrics"><span><strong>63</strong> connected notes</span><span><strong>08</strong> medical disciplines</span><span><strong>01</strong> evolving knowledge graph</span></div>
+  <div class="home-copy">
+    <p class="home-kicker">ONE VAULT <span>·</span> MANY CONNECTIONS</p>
+    <h1><span>Av</span> makes med easy</h1>
+    <p class="home-intro">Follow the links from structure and function to disease and care.</p>
+    <a class="home-hero-link" href="/library">Explore library <span>↗</span></a>
+  </div>
+  <div class="topic-orbit" aria-label="A connected study path">
+    <span class="orbit-ring orbit-ring-one"></span>
+    <span class="orbit-ring orbit-ring-two"></span>
+    <a class="orbit-node orbit-anatomy" href="/tuberculosis-vault/01-physiology/">Structure</a>
+    <a class="orbit-node orbit-pathology" href="/tuberculosis-vault/03-pathology/">Disease</a>
+    <a class="orbit-node orbit-treatment" href="/tuberculosis-vault/04-pharmacology/">Care</a>
+    <span class="orbit-center">ONE<br />SYSTEM</span>
+  </div>
+  <nav class="home-study-path" aria-label="A study path through connected topics">
+    <span class="study-path-label">Follow a concept</span>
+    <a href="/tuberculosis-vault/01-physiology/">Structure</a>
+    <span class="study-path-arrow" aria-hidden="true">→</span>
+    <a href="/tuberculosis-vault/03-pathology/">Disease</a>
+    <span class="study-path-arrow" aria-hidden="true">→</span>
+    <a href="/tuberculosis-vault/04-pharmacology/">Care</a>
+  </nav>
 </div>
 
-## Explore the disciplines
-Start with a subject, then follow the links into related concepts and clinical applications.
-
-<div class="subject-grid">
-  <a class="subject-card subject-card-muted" href="/tb/"><span class="subject-index">01</span><strong>Anatomy</strong><small>Structure &amp; systems · index planned</small><span class="subject-arrow">↗</span></a>
-  <a class="subject-card" href="/tb/01-physiology/"><span class="subject-index">02</span><strong>Physiology</strong><small>Functions &amp; mechanisms</small><span class="subject-arrow">↗</span></a>
-  <a class="subject-card" href="/tb/02-biochemistry/"><span class="subject-index">03</span><strong>Biochemistry</strong><small>Molecules &amp; pathways</small><span class="subject-arrow">↗</span></a>
-  <a class="subject-card" href="/tb/03-pathology/"><span class="subject-index">04</span><strong>Pathology</strong><small>Patterns of disease</small><span class="subject-arrow">↗</span></a>
-  <a class="subject-card" href="/tb/04-pharmacology/"><span class="subject-index">05</span><strong>Pharmacology</strong><small>Therapies &amp; targets</small><span class="subject-arrow">↗</span></a>
-  <a class="subject-card" href="/tb/05-microbiology/"><span class="subject-index">06</span><strong>Microbiology</strong><small>Pathogens &amp; host response</small><span class="subject-arrow">↗</span></a>
-  <a class="subject-card" href="/tb/10-psm/"><span class="subject-index">07</span><strong>Community Medicine</strong><small>Population &amp; prevention</small><span class="subject-arrow">↗</span></a>
-  <a class="subject-card" href="/tb/06-medicine/"><span class="subject-index">08</span><strong>Clinical Medicine</strong><small>Presentation &amp; decisions</small><span class="subject-arrow">↗</span></a>
+<section class="vaults-section" aria-labelledby="vaults-title">
+  <div class="vaults-heading">
+    <div><h2 id="vaults-title">Open a vault</h2><p>Pick a map and explore what’s inside.</p></div>
+  </div>
+  <nav class="vault-grid" aria-label="Medical topic vaults">
+    <a class="vault-link vault-leukaemia" href="/leukaemia-and-lymphoma-vault/"><span class="vault-number">01</span><strong>Leukaemia &amp; Lymphoma</strong><small>Open vault <span>↗</span></small></a>
+    <a class="vault-link vault-lupus" href="/lupus-vault/"><span class="vault-number">02</span><strong>Lupus</strong><small>Open vault <span>↗</span></small></a>
+    <a class="vault-link vault-pneumonia" href="/pneumonia/"><span class="vault-number">03</span><strong>Pneumonia</strong><small>Open vault <span>↗</span></small></a>
+    <a class="vault-link vault-tuberculosis" href="/tuberculosis-vault/"><span class="vault-number">04</span><strong>Tuberculosis</strong><small>Open vault <span>↗</span></small></a>
+  </nav>
+</section>
 </div>
-
-## Featured pathways
-Follow a curated route through the current collection.
-
-<div class="featured-grid">
-  <a class="featured-card" href="/tb/00-moc/tb-moc"><span class="featured-label">COLLECTION MAP</span><strong>Tuberculosis: the connected map</strong><span>Explore the central hub and move between subjects.</span><b>Open the map →</b></a>
-  <a class="featured-card" href="/tb/00-moc/approach-to-tb"><span class="featured-label">CLINICAL APPROACH</span><strong>Approach to tuberculosis</strong><span>Bring the key concepts together around the patient.</span><b>Start the pathway →</b></a>
-</div>
-
-## Follow the connections
-The graph and search are available beside the page. Search for a concept, open a note, and follow its links to see how mechanisms connect across the library.

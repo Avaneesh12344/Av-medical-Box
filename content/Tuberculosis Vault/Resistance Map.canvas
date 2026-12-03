@@ -1,0 +1,771 @@
+{
+  "nodes": [
+    {
+      "id": "g0",
+      "type": "group",
+      "label": "1. Drug",
+      "x": -30,
+      "y": -80,
+      "width": 400,
+      "height": 1510
+    },
+    {
+      "id": "n1",
+      "type": "file",
+      "file": "04 Pharmacology/Rifampicin.md",
+      "x": 0,
+      "y": 0,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n2",
+      "type": "file",
+      "file": "04 Pharmacology/Isoniazid.md",
+      "x": 0,
+      "y": 160,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n3",
+      "type": "file",
+      "file": "04 Pharmacology/Pyrazinamide.md",
+      "x": 0,
+      "y": 320,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n4",
+      "type": "file",
+      "file": "04 Pharmacology/Ethambutol.md",
+      "x": 0,
+      "y": 480,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n5",
+      "type": "file",
+      "file": "04 Pharmacology/Fluoroquinolones.md",
+      "x": 0,
+      "y": 640,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n6",
+      "type": "file",
+      "file": "04 Pharmacology/Amikacin.md",
+      "x": 0,
+      "y": 800,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n7",
+      "type": "file",
+      "file": "04 Pharmacology/Bedaquiline.md",
+      "x": 0,
+      "y": 960,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n8",
+      "type": "file",
+      "file": "04 Pharmacology/Linezolid.md",
+      "x": 0,
+      "y": 1120,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n9",
+      "type": "file",
+      "file": "04 Pharmacology/Pretomanid.md",
+      "x": 0,
+      "y": 1280,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "g1",
+      "type": "group",
+      "label": "2. Gene",
+      "x": 510,
+      "y": -80,
+      "width": 400,
+      "height": 1330
+    },
+    {
+      "id": "n10",
+      "type": "text",
+      "text": "**rpoB** (RRDR)",
+      "x": 540,
+      "y": 0,
+      "width": 340,
+      "height": 100
+    },
+    {
+      "id": "n11",
+      "type": "text",
+      "text": "**katG**, **inhA** promoter, ahpC",
+      "x": 540,
+      "y": 140,
+      "width": 340,
+      "height": 100
+    },
+    {
+      "id": "n12",
+      "type": "text",
+      "text": "**pncA** (and promoter)",
+      "x": 540,
+      "y": 280,
+      "width": 340,
+      "height": 100
+    },
+    {
+      "id": "n13",
+      "type": "text",
+      "text": "**embB** (embCAB)",
+      "x": 540,
+      "y": 420,
+      "width": 340,
+      "height": 100
+    },
+    {
+      "id": "n14",
+      "type": "text",
+      "text": "**gyrA**, **gyrB**",
+      "x": 540,
+      "y": 560,
+      "width": 340,
+      "height": 100
+    },
+    {
+      "id": "n15",
+      "type": "text",
+      "text": "**rrs**, **eis** promoter",
+      "x": 540,
+      "y": 700,
+      "width": 340,
+      "height": 100
+    },
+    {
+      "id": "n16",
+      "type": "text",
+      "text": "**Rv0678**, atpE, pepQ",
+      "x": 540,
+      "y": 840,
+      "width": 340,
+      "height": 100
+    },
+    {
+      "id": "n17",
+      "type": "text",
+      "text": "**rplC**, **rrl**",
+      "x": 540,
+      "y": 980,
+      "width": 340,
+      "height": 100
+    },
+    {
+      "id": "n18",
+      "type": "text",
+      "text": "**ddn**, fgd1, fbiA/B/C",
+      "x": 540,
+      "y": 1120,
+      "width": 340,
+      "height": 100
+    },
+    {
+      "id": "g2",
+      "type": "group",
+      "label": "3. Typical mutation or effect",
+      "x": 1050,
+      "y": -80,
+      "width": 400,
+      "height": 1330
+    },
+    {
+      "id": "n19",
+      "type": "text",
+      "text": "S450L (S531L), H445, D435; silent changes can fool Xpert",
+      "x": 1080,
+      "y": 0,
+      "width": 340,
+      "height": 100
+    },
+    {
+      "id": "n20",
+      "type": "text",
+      "text": "katG S315T: high-level. inhA c-15t: low-level, ethionamide cross-resistance",
+      "x": 1080,
+      "y": 140,
+      "width": 340,
+      "height": 100
+    },
+    {
+      "id": "n21",
+      "type": "text",
+      "text": "Hundreds of scattered changes; no hotspot",
+      "x": 1080,
+      "y": 280,
+      "width": 340,
+      "height": 100
+    },
+    {
+      "id": "n22",
+      "type": "text",
+      "text": "M306V/I/L: variable MIC rise",
+      "x": 1080,
+      "y": 420,
+      "width": 340,
+      "height": 100
+    },
+    {
+      "id": "n23",
+      "type": "text",
+      "text": "A90V, S91P, D94G (D94G highest level)",
+      "x": 1080,
+      "y": 560,
+      "width": 340,
+      "height": 100
+    },
+    {
+      "id": "n24",
+      "type": "text",
+      "text": "rrs A1401G: amikacin, kanamycin, capreomycin cross-resistance. eis: kanamycin only",
+      "x": 1080,
+      "y": 700,
+      "width": 340,
+      "height": 100
+    },
+    {
+      "id": "n25",
+      "type": "text",
+      "text": "Rv0678 loss: MmpS5-MmpL5 efflux, bedaquiline-clofazimine cross-resistance",
+      "x": 1080,
+      "y": 840,
+      "width": 340,
+      "height": 100
+    },
+    {
+      "id": "n26",
+      "type": "text",
+      "text": "L3 (rplC) or 23S rRNA change; rare",
+      "x": 1080,
+      "y": 980,
+      "width": 340,
+      "height": 100
+    },
+    {
+      "id": "n27",
+      "type": "text",
+      "text": "Loss of F420 pathway: delamanid and pretomanid cross-resistance",
+      "x": 1080,
+      "y": 1120,
+      "width": 340,
+      "height": 100
+    },
+    {
+      "id": "g3",
+      "type": "group",
+      "label": "4. Detected by",
+      "x": 1590,
+      "y": -80,
+      "width": 400,
+      "height": 1330
+    },
+    {
+      "id": "n28",
+      "type": "text",
+      "text": "Xpert MTB/RIF, line probe assay, sequencing",
+      "x": 1620,
+      "y": 0,
+      "width": 340,
+      "height": 100,
+      "color": "#9ca3af"
+    },
+    {
+      "id": "n29",
+      "type": "text",
+      "text": "Line probe assay (first line), Xpert XDR, sequencing",
+      "x": 1620,
+      "y": 140,
+      "width": 340,
+      "height": 100,
+      "color": "#9ca3af"
+    },
+    {
+      "id": "n30",
+      "type": "text",
+      "text": "Sequencing; phenotypic test unreliable",
+      "x": 1620,
+      "y": 280,
+      "width": 340,
+      "height": 100,
+      "color": "#9ca3af"
+    },
+    {
+      "id": "n31",
+      "type": "text",
+      "text": "Sequencing; phenotype poorly reproducible",
+      "x": 1620,
+      "y": 420,
+      "width": 340,
+      "height": 100,
+      "color": "#9ca3af"
+    },
+    {
+      "id": "n32",
+      "type": "text",
+      "text": "Line probe assay (second line), Xpert XDR",
+      "x": 1620,
+      "y": 560,
+      "width": 340,
+      "height": 100,
+      "color": "#9ca3af"
+    },
+    {
+      "id": "n33",
+      "type": "text",
+      "text": "Line probe assay (second line), Xpert XDR",
+      "x": 1620,
+      "y": 700,
+      "width": 340,
+      "height": 100,
+      "color": "#9ca3af"
+    },
+    {
+      "id": "n34",
+      "type": "text",
+      "text": "Sequencing, phenotypic MGIT",
+      "x": 1620,
+      "y": 840,
+      "width": 340,
+      "height": 100,
+      "color": "#9ca3af"
+    },
+    {
+      "id": "n35",
+      "type": "text",
+      "text": "Sequencing, phenotypic MGIT",
+      "x": 1620,
+      "y": 980,
+      "width": 340,
+      "height": 100,
+      "color": "#9ca3af"
+    },
+    {
+      "id": "n36",
+      "type": "text",
+      "text": "Sequencing",
+      "x": 1620,
+      "y": 1120,
+      "width": 340,
+      "height": 100,
+      "color": "#9ca3af"
+    },
+    {
+      "id": "g4",
+      "type": "group",
+      "label": "5. Read more",
+      "x": 2130,
+      "y": -80,
+      "width": 400,
+      "height": 1510
+    },
+    {
+      "id": "n37",
+      "type": "file",
+      "file": "05 Microbiology/rpoB and Rifampicin Resistance.md",
+      "x": 2160,
+      "y": 0,
+      "width": 340,
+      "height": 120,
+      "color": "#eab308"
+    },
+    {
+      "id": "n38",
+      "type": "file",
+      "file": "05 Microbiology/katG inhA and Isoniazid Resistance.md",
+      "x": 2160,
+      "y": 160,
+      "width": 340,
+      "height": 120,
+      "color": "#eab308"
+    },
+    {
+      "id": "n39",
+      "type": "file",
+      "file": "05 Microbiology/pncA and Pyrazinamide Resistance.md",
+      "x": 2160,
+      "y": 320,
+      "width": 340,
+      "height": 120,
+      "color": "#eab308"
+    },
+    {
+      "id": "n40",
+      "type": "file",
+      "file": "05 Microbiology/embB and Ethambutol Resistance.md",
+      "x": 2160,
+      "y": 480,
+      "width": 340,
+      "height": 120,
+      "color": "#eab308"
+    },
+    {
+      "id": "n41",
+      "type": "file",
+      "file": "05 Microbiology/gyrA and Fluoroquinolone Resistance.md",
+      "x": 2160,
+      "y": 640,
+      "width": 340,
+      "height": 120,
+      "color": "#eab308"
+    },
+    {
+      "id": "n42",
+      "type": "file",
+      "file": "05 Microbiology/Aminoglycoside and Capreomycin Resistance.md",
+      "x": 2160,
+      "y": 800,
+      "width": 340,
+      "height": 120,
+      "color": "#eab308"
+    },
+    {
+      "id": "n43",
+      "type": "file",
+      "file": "05 Microbiology/Bedaquiline and Clofazimine Resistance.md",
+      "x": 2160,
+      "y": 960,
+      "width": 340,
+      "height": 120,
+      "color": "#eab308"
+    },
+    {
+      "id": "n44",
+      "type": "file",
+      "file": "05 Microbiology/Linezolid Resistance.md",
+      "x": 2160,
+      "y": 1120,
+      "width": 340,
+      "height": 120,
+      "color": "#eab308"
+    },
+    {
+      "id": "n45",
+      "type": "file",
+      "file": "05 Microbiology/Nitroimidazole Resistance.md",
+      "x": 2160,
+      "y": 1280,
+      "width": 340,
+      "height": 120,
+      "color": "#eab308"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNode": "n1",
+      "fromSide": "right",
+      "toNode": "n10",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e2",
+      "fromNode": "n2",
+      "fromSide": "right",
+      "toNode": "n11",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e3",
+      "fromNode": "n3",
+      "fromSide": "right",
+      "toNode": "n12",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e4",
+      "fromNode": "n4",
+      "fromSide": "right",
+      "toNode": "n13",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e5",
+      "fromNode": "n5",
+      "fromSide": "right",
+      "toNode": "n14",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e6",
+      "fromNode": "n6",
+      "fromSide": "right",
+      "toNode": "n15",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e7",
+      "fromNode": "n7",
+      "fromSide": "right",
+      "toNode": "n16",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e8",
+      "fromNode": "n8",
+      "fromSide": "right",
+      "toNode": "n17",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e9",
+      "fromNode": "n9",
+      "fromSide": "right",
+      "toNode": "n18",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e10",
+      "fromNode": "n10",
+      "fromSide": "right",
+      "toNode": "n19",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e11",
+      "fromNode": "n11",
+      "fromSide": "right",
+      "toNode": "n20",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e12",
+      "fromNode": "n12",
+      "fromSide": "right",
+      "toNode": "n21",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e13",
+      "fromNode": "n13",
+      "fromSide": "right",
+      "toNode": "n22",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e14",
+      "fromNode": "n14",
+      "fromSide": "right",
+      "toNode": "n23",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e15",
+      "fromNode": "n15",
+      "fromSide": "right",
+      "toNode": "n24",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e16",
+      "fromNode": "n16",
+      "fromSide": "right",
+      "toNode": "n25",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e17",
+      "fromNode": "n17",
+      "fromSide": "right",
+      "toNode": "n26",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e18",
+      "fromNode": "n18",
+      "fromSide": "right",
+      "toNode": "n27",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e19",
+      "fromNode": "n19",
+      "fromSide": "right",
+      "toNode": "n28",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e20",
+      "fromNode": "n20",
+      "fromSide": "right",
+      "toNode": "n29",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e21",
+      "fromNode": "n21",
+      "fromSide": "right",
+      "toNode": "n30",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e22",
+      "fromNode": "n22",
+      "fromSide": "right",
+      "toNode": "n31",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e23",
+      "fromNode": "n23",
+      "fromSide": "right",
+      "toNode": "n32",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e24",
+      "fromNode": "n24",
+      "fromSide": "right",
+      "toNode": "n33",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e25",
+      "fromNode": "n25",
+      "fromSide": "right",
+      "toNode": "n34",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e26",
+      "fromNode": "n26",
+      "fromSide": "right",
+      "toNode": "n35",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e27",
+      "fromNode": "n27",
+      "fromSide": "right",
+      "toNode": "n36",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e28",
+      "fromNode": "n28",
+      "fromSide": "right",
+      "toNode": "n37",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e29",
+      "fromNode": "n29",
+      "fromSide": "right",
+      "toNode": "n38",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e30",
+      "fromNode": "n30",
+      "fromSide": "right",
+      "toNode": "n39",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e31",
+      "fromNode": "n31",
+      "fromSide": "right",
+      "toNode": "n40",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e32",
+      "fromNode": "n32",
+      "fromSide": "right",
+      "toNode": "n41",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e33",
+      "fromNode": "n33",
+      "fromSide": "right",
+      "toNode": "n42",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e34",
+      "fromNode": "n34",
+      "fromSide": "right",
+      "toNode": "n43",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e35",
+      "fromNode": "n35",
+      "fromSide": "right",
+      "toNode": "n44",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e36",
+      "fromNode": "n36",
+      "fromSide": "right",
+      "toNode": "n45",
+      "toSide": "left",
+      "toEnd": "arrow"
+    }
+  ]
+}

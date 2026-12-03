@@ -25,26 +25,25 @@ configuration:
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#fbfaf8"
-        lightgray: "#e7e5e4"
-        gray: "#78716c"
-        darkgray: "#44403c"
-        dark: "#292524"
-        secondary: "#256d6a"
-        tertiary: "#52796f"
-        highlight: "rgba(37, 109, 106, 0.10)"
-        textHighlight: "#fef08a88"
+        light: "#172c2b"
+        lightgray: "#29463f"
+        gray: "#b9ccb7"
+        darkgray: "#f1f2df"
+        dark: "#fff8e6"
+        secondary: "#f04431"
+        tertiary: "#b4e84a"
+        highlight: "rgba(180, 232, 74, 0.19)"
+        textHighlight: "#e12b2470"
       darkMode:
-        light: "#1c1f22"
-        lightgray: "#343a40"
-        gray: "#9ca3af"
-        darkgray: "#d1d5db"
-        dark: "#f3f4f6"
-        secondary: "#7dd3c7"
-        tertiary: "#a3b18a"
-        highlight: "rgba(125, 211, 199, 0.12)"
-        textHighlight: "#facc1588"
-
+        light: "#172c2b"
+        lightgray: "#29463f"
+        gray: "#b9ccb7"
+        darkgray: "#f1f2df"
+        dark: "#fff8e6"
+        secondary: "#f04431"
+        tertiary: "#b4e84a"
+        highlight: "rgba(180, 232, 74, 0.19)"
+        textHighlight: "#e12b2470"
   links:
     markdownLinkResolution: shortest
 
@@ -126,6 +125,14 @@ plugins:
     enabled: true
   - source: "@quartz-community/explorer"
     enabled: true
+    options:
+      title: "Browse topics"
+      folderClickBehavior: link
+      folderDefaultState: collapsed
+      useSavedState: true
+      sort:
+        - folder
+        - title
     layout:
       position: left
       priority: 50
@@ -137,11 +144,8 @@ plugins:
   - source: "@quartz-community/search"
     enabled: true
     layout:
-      position: left
-      priority: 20
-      group: toolbar
-      groupOptions:
-        grow: true
+      position: beforeBody
+      priority: 5
   - source: "@quartz-community/backlinks"
     enabled: true
     layout:
@@ -168,7 +172,7 @@ plugins:
       position: left
       priority: 10
   - source: "@quartz-community/darkmode"
-    enabled: true
+    enabled: false
     layout:
       position: left
       priority: 30
@@ -205,9 +209,11 @@ plugins:
   - source: "@quartz-community/recent-notes"
     enabled: true
     options:
-      title: Recently updated
-      limit: 5
+      title: New & updated
+      limit: 3
       hideFolderPages: true
+      hideTagPages: true
+      showTags: false
   - source: "@quartz-community/spacer"
     enabled: true
     options: {}
@@ -278,3 +284,6 @@ layout:
         right: []
     canvas: {}
     bases: {}
+
+
+

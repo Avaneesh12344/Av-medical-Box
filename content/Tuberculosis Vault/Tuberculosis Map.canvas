@@ -1,0 +1,469 @@
+{
+  "nodes": [
+    {
+      "id": "g0",
+      "type": "group",
+      "label": "1. Exposure",
+      "x": -30,
+      "y": -80,
+      "width": 400,
+      "height": 550
+    },
+    {
+      "id": "n1",
+      "type": "file",
+      "file": "05 Microbiology/Mycobacterium tuberculosis.md",
+      "x": 0,
+      "y": 0,
+      "width": 340,
+      "height": 120,
+      "color": "#eab308"
+    },
+    {
+      "id": "n2",
+      "type": "file",
+      "file": "01 Physiology/Lung Defence Mechanisms.md",
+      "x": 0,
+      "y": 160,
+      "width": 340,
+      "height": 120,
+      "color": "#3b82f6"
+    },
+    {
+      "id": "n3",
+      "type": "file",
+      "file": "03 Pathology/Primary Tuberculosis.md",
+      "x": 0,
+      "y": 320,
+      "width": 340,
+      "height": 120,
+      "color": "#ef4444"
+    },
+    {
+      "id": "g1",
+      "type": "group",
+      "label": "2. Immune response",
+      "x": 510,
+      "y": -80,
+      "width": 400,
+      "height": 550
+    },
+    {
+      "id": "n4",
+      "type": "file",
+      "file": "02 Biochemistry/IFN-gamma and IL-12 Axis.md",
+      "x": 540,
+      "y": 0,
+      "width": 340,
+      "height": 120,
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "n5",
+      "type": "file",
+      "file": "03 Pathology/Granuloma and Caseous Necrosis.md",
+      "x": 540,
+      "y": 160,
+      "width": 340,
+      "height": 120,
+      "color": "#ef4444"
+    },
+    {
+      "id": "n6",
+      "type": "file",
+      "file": "06 Medicine/Latent TB and Preventive Therapy.md",
+      "x": 540,
+      "y": 320,
+      "width": 340,
+      "height": 120,
+      "color": "#f97316"
+    },
+    {
+      "id": "g2",
+      "type": "group",
+      "label": "3. Disease forms",
+      "x": 1050,
+      "y": -80,
+      "width": 400,
+      "height": 870
+    },
+    {
+      "id": "n7",
+      "type": "file",
+      "file": "03 Pathology/Secondary Tuberculosis.md",
+      "x": 1080,
+      "y": 0,
+      "width": 340,
+      "height": 120,
+      "color": "#ef4444"
+    },
+    {
+      "id": "n8",
+      "type": "file",
+      "file": "03 Pathology/Miliary Tuberculosis.md",
+      "x": 1080,
+      "y": 160,
+      "width": 340,
+      "height": 120,
+      "color": "#ef4444"
+    },
+    {
+      "id": "n9",
+      "type": "file",
+      "file": "03 Pathology/Extrapulmonary Tuberculosis.md",
+      "x": 1080,
+      "y": 320,
+      "width": 340,
+      "height": 120,
+      "color": "#ef4444"
+    },
+    {
+      "id": "n10",
+      "type": "file",
+      "file": "06 Medicine/Tuberculous Meningitis.md",
+      "x": 1080,
+      "y": 480,
+      "width": 340,
+      "height": 120,
+      "color": "#f97316"
+    },
+    {
+      "id": "n11",
+      "type": "file",
+      "file": "06 Medicine/Drug-resistant Tuberculosis.md",
+      "x": 1080,
+      "y": 640,
+      "width": 340,
+      "height": 120,
+      "color": "#f97316"
+    },
+    {
+      "id": "g3",
+      "type": "group",
+      "label": "4. Detect",
+      "x": 1590,
+      "y": -80,
+      "width": 400,
+      "height": 710
+    },
+    {
+      "id": "n12",
+      "type": "file",
+      "file": "09 Investigations/Xpert MTB-RIF.md",
+      "x": 1620,
+      "y": 0,
+      "width": 340,
+      "height": 120,
+      "color": "#9ca3af"
+    },
+    {
+      "id": "n13",
+      "type": "file",
+      "file": "09 Investigations/Sputum AFB Smear.md",
+      "x": 1620,
+      "y": 160,
+      "width": 340,
+      "height": 120,
+      "color": "#9ca3af"
+    },
+    {
+      "id": "n14",
+      "type": "file",
+      "file": "09 Investigations/Chest X-ray in TB.md",
+      "x": 1620,
+      "y": 320,
+      "width": 340,
+      "height": 120,
+      "color": "#9ca3af"
+    },
+    {
+      "id": "n15",
+      "type": "file",
+      "file": "09 Investigations/Mantoux Test.md",
+      "x": 1620,
+      "y": 480,
+      "width": 340,
+      "height": 120,
+      "color": "#9ca3af"
+    },
+    {
+      "id": "g4",
+      "type": "group",
+      "label": "5. Treat",
+      "x": 2130,
+      "y": -80,
+      "width": 400,
+      "height": 710
+    },
+    {
+      "id": "n16",
+      "type": "file",
+      "file": "06 Medicine/Standard Treatment Regimens.md",
+      "x": 2160,
+      "y": 0,
+      "width": 340,
+      "height": 120,
+      "color": "#f97316"
+    },
+    {
+      "id": "n17",
+      "type": "file",
+      "file": "04 Pharmacology/Isoniazid.md",
+      "x": 2160,
+      "y": 160,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n18",
+      "type": "file",
+      "file": "04 Pharmacology/Rifampicin.md",
+      "x": 2160,
+      "y": 320,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n19",
+      "type": "file",
+      "file": "04 Pharmacology/Second-line and Newer Drugs.md",
+      "x": 2160,
+      "y": 480,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "g5",
+      "type": "group",
+      "label": "6. Prevent and control",
+      "x": 2670,
+      "y": -80,
+      "width": 400,
+      "height": 550
+    },
+    {
+      "id": "n20",
+      "type": "file",
+      "file": "05 Microbiology/BCG Vaccine.md",
+      "x": 2700,
+      "y": 0,
+      "width": 340,
+      "height": 120,
+      "color": "#eab308"
+    },
+    {
+      "id": "n21",
+      "type": "file",
+      "file": "10 PSM/Contact Tracing and Infection Control.md",
+      "x": 2700,
+      "y": 160,
+      "width": 340,
+      "height": 120,
+      "color": "#84cc16"
+    },
+    {
+      "id": "n22",
+      "type": "file",
+      "file": "10 PSM/National TB Programme and DOTS.md",
+      "x": 2700,
+      "y": 320,
+      "width": 340,
+      "height": 120,
+      "color": "#84cc16"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNode": "n1",
+      "fromSide": "bottom",
+      "toNode": "n2",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "droplet nuclei inhaled"
+    },
+    {
+      "id": "e2",
+      "fromNode": "n2",
+      "fromSide": "bottom",
+      "toNode": "n3",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "survives in macrophage"
+    },
+    {
+      "id": "e3",
+      "fromNode": "n3",
+      "fromSide": "right",
+      "toNode": "n4",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "Th1 response at 3-8 weeks"
+    },
+    {
+      "id": "e4",
+      "fromNode": "n4",
+      "fromSide": "bottom",
+      "toNode": "n5",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "activates macrophages"
+    },
+    {
+      "id": "e5",
+      "fromNode": "n5",
+      "fromSide": "bottom",
+      "toNode": "n6",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "contained, dormant"
+    },
+    {
+      "id": "e6",
+      "fromNode": "n6",
+      "fromSide": "right",
+      "toNode": "n7",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "reactivation"
+    },
+    {
+      "id": "e7",
+      "fromNode": "n3",
+      "fromSide": "right",
+      "toNode": "n8",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "blood spread"
+    },
+    {
+      "id": "e8",
+      "fromNode": "n7",
+      "fromSide": "bottom",
+      "toNode": "n8",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "erodes a vessel"
+    },
+    {
+      "id": "e9",
+      "fromNode": "n8",
+      "fromSide": "bottom",
+      "toNode": "n10",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "meningeal seeding"
+    },
+    {
+      "id": "e10",
+      "fromNode": "n3",
+      "fromSide": "right",
+      "toNode": "n9",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "lymph or blood spread"
+    },
+    {
+      "id": "e11",
+      "fromNode": "n7",
+      "fromSide": "right",
+      "toNode": "n12",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "test first"
+    },
+    {
+      "id": "e12",
+      "fromNode": "n7",
+      "fromSide": "right",
+      "toNode": "n14",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "upper-zone cavity"
+    },
+    {
+      "id": "e13",
+      "fromNode": "n6",
+      "fromSide": "right",
+      "toNode": "n15",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "detected by"
+    },
+    {
+      "id": "e14",
+      "fromNode": "n12",
+      "fromSide": "right",
+      "toNode": "n16",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "rifampicin susceptible"
+    },
+    {
+      "id": "e15",
+      "fromNode": "n12",
+      "fromSide": "left",
+      "toNode": "n11",
+      "toSide": "right",
+      "toEnd": "arrow",
+      "label": "rifampicin resistant"
+    },
+    {
+      "id": "e16",
+      "fromNode": "n16",
+      "fromSide": "bottom",
+      "toNode": "n17",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "contains"
+    },
+    {
+      "id": "e17",
+      "fromNode": "n16",
+      "fromSide": "bottom",
+      "toNode": "n18",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "contains"
+    },
+    {
+      "id": "e18",
+      "fromNode": "n11",
+      "fromSide": "right",
+      "toNode": "n19",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "treated with"
+    },
+    {
+      "id": "e19",
+      "fromNode": "n20",
+      "fromSide": "left",
+      "toNode": "n8",
+      "toSide": "right",
+      "toEnd": "arrow",
+      "label": "prevents severe childhood forms"
+    },
+    {
+      "id": "e20",
+      "fromNode": "n21",
+      "fromSide": "left",
+      "toNode": "n6",
+      "toSide": "right",
+      "toEnd": "arrow",
+      "label": "preventive therapy"
+    },
+    {
+      "id": "e21",
+      "fromNode": "n22",
+      "fromSide": "left",
+      "toNode": "n16",
+      "toSide": "right",
+      "toEnd": "arrow",
+      "label": "delivers free care"
+    }
+  ]
+}

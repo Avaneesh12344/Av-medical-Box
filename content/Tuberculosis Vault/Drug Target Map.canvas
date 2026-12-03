@@ -1,0 +1,737 @@
+{
+  "nodes": [
+    {
+      "id": "g0",
+      "type": "group",
+      "label": "1. Target",
+      "x": -30,
+      "y": -80,
+      "width": 400,
+      "height": 1750
+    },
+    {
+      "id": "n1",
+      "type": "text",
+      "text": "**Mycolic acid synthesis**\nInhA (isoniazid, ethionamide)",
+      "x": 0,
+      "y": 0,
+      "width": 340,
+      "height": 100,
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "n2",
+      "type": "text",
+      "text": "**Arabinogalactan**\nEmbB arabinosyl transferase",
+      "x": 0,
+      "y": 140,
+      "width": 340,
+      "height": 100,
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "n3",
+      "type": "text",
+      "text": "**RNA polymerase β subunit**\nrpoB",
+      "x": 0,
+      "y": 280,
+      "width": 340,
+      "height": 100,
+      "color": "#3b82f6"
+    },
+    {
+      "id": "n4",
+      "type": "text",
+      "text": "**DNA gyrase**\nGyrA, GyrB",
+      "x": 0,
+      "y": 420,
+      "width": 340,
+      "height": 100,
+      "color": "#3b82f6"
+    },
+    {
+      "id": "n5",
+      "type": "text",
+      "text": "**30S ribosome**\nS12, 16S rRNA",
+      "x": 0,
+      "y": 560,
+      "width": 340,
+      "height": 100,
+      "color": "#3b82f6"
+    },
+    {
+      "id": "n6",
+      "type": "text",
+      "text": "**50S ribosome**\n23S rRNA, peptidyl transferase",
+      "x": 0,
+      "y": 700,
+      "width": 340,
+      "height": 100,
+      "color": "#3b82f6"
+    },
+    {
+      "id": "n7",
+      "type": "text",
+      "text": "**ATP synthase**\nc subunit (atpE)",
+      "x": 0,
+      "y": 840,
+      "width": 340,
+      "height": 100,
+      "color": "#eab308"
+    },
+    {
+      "id": "n8",
+      "type": "text",
+      "text": "**Peptidoglycan**\nalr, ddl, L,D-transpeptidase",
+      "x": 0,
+      "y": 980,
+      "width": 340,
+      "height": 100,
+      "color": "#eab308"
+    },
+    {
+      "id": "n9",
+      "type": "text",
+      "text": "**Folate pathway**\nDHFR, thyA",
+      "x": 0,
+      "y": 1120,
+      "width": 340,
+      "height": 100,
+      "color": "#eab308"
+    },
+    {
+      "id": "n10",
+      "type": "text",
+      "text": "**Acidic-pH persisters**\nPncA-activated pyrazinoic acid",
+      "x": 0,
+      "y": 1260,
+      "width": 340,
+      "height": 100,
+      "color": "#f97316"
+    },
+    {
+      "id": "n11",
+      "type": "text",
+      "text": "**Ddn and F420 activation**\nMycolic acid plus nitric oxide",
+      "x": 0,
+      "y": 1400,
+      "width": 340,
+      "height": 100,
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "n12",
+      "type": "text",
+      "text": "**Redox cycling, membrane**\n(incompletely defined)",
+      "x": 0,
+      "y": 1540,
+      "width": 340,
+      "height": 100,
+      "color": "#9ca3af"
+    },
+    {
+      "id": "g1",
+      "type": "group",
+      "label": "2. Drug",
+      "x": 510,
+      "y": -80,
+      "width": 400,
+      "height": 2950
+    },
+    {
+      "id": "n13",
+      "type": "file",
+      "file": "04 Pharmacology/Isoniazid.md",
+      "x": 540,
+      "y": 0,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n14",
+      "type": "file",
+      "file": "04 Pharmacology/Ethionamide.md",
+      "x": 540,
+      "y": 160,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n15",
+      "type": "file",
+      "file": "04 Pharmacology/Ethambutol.md",
+      "x": 540,
+      "y": 320,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n16",
+      "type": "file",
+      "file": "04 Pharmacology/Rifampicin.md",
+      "x": 540,
+      "y": 480,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n17",
+      "type": "file",
+      "file": "04 Pharmacology/Rifabutin.md",
+      "x": 540,
+      "y": 640,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n18",
+      "type": "file",
+      "file": "04 Pharmacology/Rifapentine.md",
+      "x": 540,
+      "y": 800,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n19",
+      "type": "file",
+      "file": "04 Pharmacology/Fluoroquinolones.md",
+      "x": 540,
+      "y": 960,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n20",
+      "type": "file",
+      "file": "04 Pharmacology/Streptomycin.md",
+      "x": 540,
+      "y": 1120,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n21",
+      "type": "file",
+      "file": "04 Pharmacology/Amikacin.md",
+      "x": 540,
+      "y": 1280,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n22",
+      "type": "file",
+      "file": "04 Pharmacology/Linezolid.md",
+      "x": 540,
+      "y": 1440,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n23",
+      "type": "file",
+      "file": "04 Pharmacology/Bedaquiline.md",
+      "x": 540,
+      "y": 1600,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n24",
+      "type": "file",
+      "file": "04 Pharmacology/Cycloserine.md",
+      "x": 540,
+      "y": 1760,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n25",
+      "type": "file",
+      "file": "04 Pharmacology/Carbapenems.md",
+      "x": 540,
+      "y": 1920,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n26",
+      "type": "file",
+      "file": "04 Pharmacology/Para-aminosalicylic Acid.md",
+      "x": 540,
+      "y": 2080,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n27",
+      "type": "file",
+      "file": "04 Pharmacology/Pyrazinamide.md",
+      "x": 540,
+      "y": 2240,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n28",
+      "type": "file",
+      "file": "04 Pharmacology/Pretomanid.md",
+      "x": 540,
+      "y": 2400,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n29",
+      "type": "file",
+      "file": "04 Pharmacology/Delamanid.md",
+      "x": 540,
+      "y": 2560,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "n30",
+      "type": "file",
+      "file": "04 Pharmacology/Clofazimine.md",
+      "x": 540,
+      "y": 2720,
+      "width": 340,
+      "height": 120,
+      "color": "#22c55e"
+    },
+    {
+      "id": "g2",
+      "type": "group",
+      "label": "3. Resistance",
+      "x": 1050,
+      "y": -80,
+      "width": 400,
+      "height": 1670
+    },
+    {
+      "id": "n31",
+      "type": "file",
+      "file": "05 Microbiology/katG inhA and Isoniazid Resistance.md",
+      "x": 1080,
+      "y": 0,
+      "width": 340,
+      "height": 120,
+      "color": "#eab308"
+    },
+    {
+      "id": "n32",
+      "type": "file",
+      "file": "05 Microbiology/embB and Ethambutol Resistance.md",
+      "x": 1080,
+      "y": 160,
+      "width": 340,
+      "height": 120,
+      "color": "#eab308"
+    },
+    {
+      "id": "n33",
+      "type": "file",
+      "file": "05 Microbiology/rpoB and Rifampicin Resistance.md",
+      "x": 1080,
+      "y": 320,
+      "width": 340,
+      "height": 120,
+      "color": "#eab308"
+    },
+    {
+      "id": "n34",
+      "type": "file",
+      "file": "05 Microbiology/gyrA and Fluoroquinolone Resistance.md",
+      "x": 1080,
+      "y": 480,
+      "width": 340,
+      "height": 120,
+      "color": "#eab308"
+    },
+    {
+      "id": "n35",
+      "type": "file",
+      "file": "05 Microbiology/Aminoglycoside and Capreomycin Resistance.md",
+      "x": 1080,
+      "y": 640,
+      "width": 340,
+      "height": 120,
+      "color": "#eab308"
+    },
+    {
+      "id": "n36",
+      "type": "file",
+      "file": "05 Microbiology/Linezolid Resistance.md",
+      "x": 1080,
+      "y": 800,
+      "width": 340,
+      "height": 120,
+      "color": "#eab308"
+    },
+    {
+      "id": "n37",
+      "type": "file",
+      "file": "05 Microbiology/Bedaquiline and Clofazimine Resistance.md",
+      "x": 1080,
+      "y": 960,
+      "width": 340,
+      "height": 120,
+      "color": "#eab308"
+    },
+    {
+      "id": "n38",
+      "type": "file",
+      "file": "05 Microbiology/pncA and Pyrazinamide Resistance.md",
+      "x": 1080,
+      "y": 1120,
+      "width": 340,
+      "height": 120,
+      "color": "#eab308"
+    },
+    {
+      "id": "n39",
+      "type": "file",
+      "file": "05 Microbiology/Nitroimidazole Resistance.md",
+      "x": 1080,
+      "y": 1280,
+      "width": 340,
+      "height": 120,
+      "color": "#eab308"
+    },
+    {
+      "id": "n40",
+      "type": "file",
+      "file": "05 Microbiology/Efflux Pumps and Intrinsic Resistance.md",
+      "x": 1080,
+      "y": 1440,
+      "width": 340,
+      "height": 120,
+      "color": "#eab308"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNode": "n1",
+      "fromSide": "right",
+      "toNode": "n13",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "prodrug (KatG)"
+    },
+    {
+      "id": "e2",
+      "fromNode": "n1",
+      "fromSide": "right",
+      "toNode": "n14",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "prodrug (EthA)"
+    },
+    {
+      "id": "e3",
+      "fromNode": "n2",
+      "fromSide": "right",
+      "toNode": "n15",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e4",
+      "fromNode": "n3",
+      "fromSide": "right",
+      "toNode": "n16",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e5",
+      "fromNode": "n3",
+      "fromSide": "right",
+      "toNode": "n17",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e6",
+      "fromNode": "n3",
+      "fromSide": "right",
+      "toNode": "n18",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e7",
+      "fromNode": "n4",
+      "fromSide": "right",
+      "toNode": "n19",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e8",
+      "fromNode": "n5",
+      "fromSide": "right",
+      "toNode": "n20",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e9",
+      "fromNode": "n5",
+      "fromSide": "right",
+      "toNode": "n21",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e10",
+      "fromNode": "n6",
+      "fromSide": "right",
+      "toNode": "n22",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e11",
+      "fromNode": "n7",
+      "fromSide": "right",
+      "toNode": "n23",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e12",
+      "fromNode": "n8",
+      "fromSide": "right",
+      "toNode": "n24",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e13",
+      "fromNode": "n8",
+      "fromSide": "right",
+      "toNode": "n25",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e14",
+      "fromNode": "n9",
+      "fromSide": "right",
+      "toNode": "n26",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e15",
+      "fromNode": "n10",
+      "fromSide": "right",
+      "toNode": "n27",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e16",
+      "fromNode": "n11",
+      "fromSide": "right",
+      "toNode": "n28",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e17",
+      "fromNode": "n11",
+      "fromSide": "right",
+      "toNode": "n29",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e18",
+      "fromNode": "n12",
+      "fromSide": "right",
+      "toNode": "n30",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e19",
+      "fromNode": "n13",
+      "fromSide": "right",
+      "toNode": "n31",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "katG, inhA"
+    },
+    {
+      "id": "e20",
+      "fromNode": "n14",
+      "fromSide": "right",
+      "toNode": "n31",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "inhA cross-resistance"
+    },
+    {
+      "id": "e21",
+      "fromNode": "n15",
+      "fromSide": "right",
+      "toNode": "n32",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "embB"
+    },
+    {
+      "id": "e22",
+      "fromNode": "n16",
+      "fromSide": "right",
+      "toNode": "n33",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "rpoB"
+    },
+    {
+      "id": "e23",
+      "fromNode": "n17",
+      "fromSide": "right",
+      "toNode": "n33",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e24",
+      "fromNode": "n18",
+      "fromSide": "right",
+      "toNode": "n33",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e25",
+      "fromNode": "n19",
+      "fromSide": "right",
+      "toNode": "n34",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "gyrA"
+    },
+    {
+      "id": "e26",
+      "fromNode": "n20",
+      "fromSide": "right",
+      "toNode": "n35",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "rpsL, rrs"
+    },
+    {
+      "id": "e27",
+      "fromNode": "n21",
+      "fromSide": "right",
+      "toNode": "n35",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "rrs A1401G"
+    },
+    {
+      "id": "e28",
+      "fromNode": "n22",
+      "fromSide": "right",
+      "toNode": "n36",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "rplC, rrl"
+    },
+    {
+      "id": "e29",
+      "fromNode": "n23",
+      "fromSide": "right",
+      "toNode": "n37",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "Rv0678, atpE"
+    },
+    {
+      "id": "e30",
+      "fromNode": "n30",
+      "fromSide": "right",
+      "toNode": "n37",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "Rv0678 cross"
+    },
+    {
+      "id": "e31",
+      "fromNode": "n24",
+      "fromSide": "right",
+      "toNode": "n40",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e32",
+      "fromNode": "n25",
+      "fromSide": "right",
+      "toNode": "n40",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "BlaC"
+    },
+    {
+      "id": "e33",
+      "fromNode": "n26",
+      "fromSide": "right",
+      "toNode": "n40",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e34",
+      "fromNode": "n27",
+      "fromSide": "right",
+      "toNode": "n38",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "pncA"
+    },
+    {
+      "id": "e35",
+      "fromNode": "n28",
+      "fromSide": "right",
+      "toNode": "n39",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "ddn, fbi"
+    },
+    {
+      "id": "e36",
+      "fromNode": "n29",
+      "fromSide": "right",
+      "toNode": "n39",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "ddn, fbi"
+    }
+  ]
+}
